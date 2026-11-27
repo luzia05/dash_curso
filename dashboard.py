@@ -27,4 +27,3 @@ st.title('DashCovid')
 
 df = pd.read_csv('f500 - f500.csv')
 
-df.head()
