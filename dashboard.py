@@ -7,10 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1Pu8cvTJ_RPLydDwDrFj2vduS1ilMW8LF
 """
 
-# instala streamlit
-
-!pip install -q streamlit
-
 # importa as bibliotecas. streamlit é o ambiente para visualizar; ele acessa os dados pelo github.
 
 import pandas as pd
